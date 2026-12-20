@@ -1,0 +1,140 @@
+2026-12-20 11:05:12 INFO    [Main] Програму запущено
+2026-12-20 11:13:54 FINE    [Main] Вибрано пункт меню 1
+2026-12-20 11:14:07 FINE    [FileManager] Відкриваю файл для читання: text.txt
+2026-12-20 11:14:07 FINE    [FileManager] Відкриваю символьний потік читання: text.txt
+2026-12-20 11:14:07 INFO    [FileManager] Прочитано рядків: 4 (файл text.txt)
+2026-12-20 11:14:07 FINE    [MaxWordsLineFinder] Пошук рядка з максимальною кількістю слів серед 4 рядків
+2026-12-20 11:14:07 INFO    [MaxWordsLineFinder] Максимум слів (14) у рядку №2
+2026-12-20 11:14:52 FINE    [Main] Вибрано пункт меню 1
+2026-12-20 11:15:08 FINE    [FileManager] Відкриваю файл для читання: no_such_file.txt
+2026-12-20 11:15:08 FINE    [FileManager] Відкриваю символьний потік читання: no_such_file.txt
+2026-12-20 11:15:08 WARNING [Main] Файл не знайдено або немає доступу: no_such_file.txt (Не удается найти указанный файл)
+2026-12-20 11:15:36 FINE    [Main] Вибрано пункт меню 1
+2026-12-20 11:15:38 FINE    [FileManager] Відкриваю файл для читання: no_such_file.txt
+2026-12-20 11:15:38 FINE    [FileManager] Відкриваю символьний потік читання: no_such_file.txt
+2026-12-20 11:15:38 WARNING [Main] Файл не знайдено або немає доступу: no_such_file.txt (Не удается найти указанный файл)
+2026-12-20 11:16:03 FINE    [Main] Вибрано пункт меню 4
+2026-12-20 11:16:30 FINE    [Cipher] Шифрування рядка довжиною 13
+2026-12-20 11:16:30 FINE    [Cipher] Оброблено символів: 13
+2026-12-20 11:16:30 FINE    [Cipher] Розшифрування рядка довжиною 13
+2026-12-20 11:16:30 FINE    [Cipher] Оброблено символів: 13
+2026-12-20 11:16:54 FINE    [Main] Вибрано пункт меню 5
+2026-12-20 11:17:03 INFO    [TagCounter] Завантаження сторінки http://127.0.0.1:8765/page.html
+2026-12-20 11:17:03 SEVERE  [Main] Помилка вводу-виводу
+java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:694)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:539)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:644)
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:290)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:394)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:416)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1327)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1260)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1146)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1075)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1707)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1632)
+	at TagCounter.countFromUrl(TagCounter.java:44)
+	at Main.countTags(Main.java:144)
+	at Main.run(Main.java:56)
+	at Main.main(Main.java:38)
+2026-12-20 11:18:26 FINE    [Main] Вибрано пункт меню 5
+2026-12-20 11:18:27 INFO    [TagCounter] Завантаження сторінки file:///C:/PROJECT/Task_10/page.html
+2026-12-20 11:18:27 WARNING [Main] Файл не знайдено або немає доступу: C:\PROJECT\Task_10\page.html (Системе не удается найти указанный путь)
+2026-12-20 11:18:34 FINE    [Main] Вибрано пункт меню 5
+2026-12-20 11:18:41 INFO    [TagCounter] Завантаження сторінки https://example.com
+2026-12-20 11:18:42 FINE    [TagCounter] З'єднання встановлено, читаю відповідь
+2026-12-20 11:18:42 FINE    [TagCounter] Отримано HTML довжиною 577 символів
+2026-12-20 11:18:42 INFO    [TagCounter] Знайдено тегів: різних 9, усього 10
+2026-12-20 11:20:28 FINE    [Main] Вибрано пункт меню 5
+2026-12-20 11:20:36 INFO    [TagCounter] Завантаження сторінки htp:/bad url
+2026-12-20 11:20:36 WARNING [Main] Некоректний URL: htp:/bad url
+2026-12-20 11:21:16 FINE    [Main] Вибрано пункт меню 5
+2026-12-20 11:21:17 INFO    [TagCounter] Завантаження сторінки http://127.0.0.1:9/page.html
+2026-12-20 11:21:17 SEVERE  [Main] Помилка вводу-виводу
+java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:694)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:539)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:644)
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:290)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:394)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:416)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1327)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1260)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1146)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1075)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1707)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1632)
+	at TagCounter.countFromUrl(TagCounter.java:44)
+	at Main.countTags(Main.java:144)
+	at Main.run(Main.java:56)
+	at Main.main(Main.java:38)
+2026-12-20 11:21:39 FINE    [Main] Вибрано пункт меню 6
+2026-12-20 11:21:53 INFO    [FileManager] Зберігаю об'єкт TagStatistics у файл tags.ser
+2026-12-20 11:21:53 FINE    [FileManager] Об'єкт записано
+2026-12-20 11:22:12 FINE    [Main] Вибрано пункт меню 7
+2026-12-20 11:22:18 INFO    [FileManager] Читаю об'єкт TagStatistics з файлу tags.ser
+2026-12-20 11:22:18 FINE    [FileManager] Об'єкт прочитано
+2026-12-20 11:23:03 FINE    [Main] Вибрано пункт меню 7
+2026-12-20 11:23:11 INFO    [FileManager] Читаю об'єкт TagStatistics з файлу text.txt
+2026-12-20 11:23:11 WARNING [Main] Файл не містить збереженої статистики тегів
+java.io.StreamCorruptedException: invalid stream header: D09FD0B5
+	at java.base/java.io.ObjectInputStream.readStreamHeader(ObjectInputStream.java:989)
+	at java.base/java.io.ObjectInputStream.<init>(ObjectInputStream.java:416)
+	at FileManager.loadObject(FileManager.java:67)
+	at Main.loadStats(Main.java:161)
+	at Main.run(Main.java:58)
+	at Main.main(Main.java:38)
+2026-12-20 11:23:32 FINE    [Main] Вибрано пункт меню 0
+2026-12-20 11:23:32 INFO    [Main] Програму завершено
+2026-12-20 12:24:41 INFO    [Main] Програму запущено
+2026-12-20 12:24:44 FINE    [Main] Вибрано пункт меню 9
+2026-12-20 12:25:17 FINE    [Main] Тестове повідомлення рівня FINE
+2026-12-20 12:25:17 INFO    [Main] Тестове повідомлення рівня INFO
+2026-12-20 12:25:17 WARNING [Main] Тестове повідомлення рівня WARNING
+2026-12-20 12:25:17 SEVERE  [Main] Тестове повідомлення рівня SEVERE
+2026-12-20 12:26:05 INFO    [Main] Рівень консольного виводу змінено на INFO
+2026-12-20 12:26:43 FINE    [Main] Тестове повідомлення рівня FINE
+2026-12-20 12:26:43 INFO    [Main] Тестове повідомлення рівня INFO
+2026-12-20 12:26:43 WARNING [Main] Тестове повідомлення рівня WARNING
+2026-12-20 12:26:43 SEVERE  [Main] Тестове повідомлення рівня SEVERE
+2026-12-20 12:27:50 INFO    [Main] Рівень логера змінено на FINEST
+2026-12-20 12:28:22 INFO    [Main] Рівень виводу у файл змінено на FINEST
+2026-12-20 12:29:33 FINEST  [Main] Тестове повідомлення рівня FINEST
+2026-12-20 12:29:33 FINE    [Main] Тестове повідомлення рівня FINE
+2026-12-20 12:29:33 INFO    [Main] Тестове повідомлення рівня INFO
+2026-12-20 12:29:33 WARNING [Main] Тестове повідомлення рівня WARNING
+2026-12-20 12:29:33 SEVERE  [Main] Тестове повідомлення рівня SEVERE
+2026-12-20 12:29:39 INFO    [Main] Відновлено типові рівні логування
+2026-12-20 12:31:00 FINE    [Main] Вибрано пункт меню 0
+2026-12-20 12:31:00 INFO    [Main] Програму завершено
+2026-12-20 12:32:34 INFO    [Main] Програму запущено
+2026-12-20 12:32:45 FINE    [Main] Вибрано пункт меню 8
+2026-12-20 12:32:52 INFO    [Main] Мову інтерфейсу змінено на en
+2026-12-20 12:33:23 FINE    [Main] Вибрано пункт меню 1
+2026-12-20 12:33:34 FINE    [FileManager] Відкриваю файл для читання: no_file.txt
+2026-12-20 12:33:34 FINE    [FileManager] Відкриваю символьний потік читання: no_file.txt
+2026-12-20 12:33:34 WARNING [Main] Файл не знайдено або немає доступу: no_file.txt (Не удается найти указанный файл)
+2026-12-20 12:33:57 FINE    [Main] Вибрано пункт меню 9
+2026-12-20 12:34:43 FINE    [Main] Вибрано пункт меню 8
+2026-12-20 12:34:53 INFO    [Main] Мову інтерфейсу змінено на de
+2026-12-20 12:35:36 FINE    [Main] Вибрано пункт меню 1
+2026-12-20 12:35:42 FINE    [FileManager] Відкриваю файл для читання: text.txt
+2026-12-20 12:35:42 FINE    [FileManager] Відкриваю символьний потік читання: text.txt
+2026-12-20 12:35:42 INFO    [FileManager] Прочитано рядків: 4 (файл text.txt)
+2026-12-20 12:35:42 FINE    [MaxWordsLineFinder] Пошук рядка з максимальною кількістю слів серед 4 рядків
+2026-12-20 12:35:42 INFO    [MaxWordsLineFinder] Максимум слів (14) у рядку №2
+2026-12-20 12:36:18 FINE    [Main] Вибрано пункт меню 8
+2026-12-20 12:36:21 INFO    [Main] Мову інтерфейсу змінено на uk
+2026-12-20 12:37:10 FINE    [Main] Вибрано пункт меню 0
+2026-12-20 12:37:10 INFO    [Main] Програму завершено
